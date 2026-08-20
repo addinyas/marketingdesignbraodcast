@@ -1,0 +1,7 @@
+{
+  "name": "Broadcast & CRM Pro",
+  "description": "Modern WhatsApp Broadcast, Customer Credit Management, and AI Automation Dashboard with 3 switchable professional design archetypes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

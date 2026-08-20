@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRD Design - Role Marketing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @media print {
+            .no-print { display: none !important; }
+            body { background-color: white !important; }
+            .print-border { border-color: #e2e8f0 !important; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans p-6 md:p-12 leading-relaxed">
+    <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-slate-200 print-border">
+        <!-- Header -->
+        <div class="flex justify-between items-start mb-8 pb-6 border-b border-slate-200 print-border">
+            <div>
+                <h1 class="text-3xl font-extrabold text-slate-900 tracking-tight">Product Requirements Document (PRD)</h1>
+                <p class="text-lg text-slate-500 mt-2 font-medium">Pembaruan Desain Antarmuka (UI/UX) - Role Marketing</p>
+            </div>
+            <button onclick="window.print()" class="no-print px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-xl shadow-sm transition-colors flex items-center gap-2">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                Simpan PDF
+            </button>
+        </div>
+
+        <!-- Content -->
+        <div class="space-y-8">
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-3">1. Informasi Dokumen</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 bg-slate-50 p-4 rounded-xl border border-slate-100 print-border">
+                    <div><p class="text-xs text-slate-500 uppercase font-bold tracking-wider">Nama Dokumen</p><p class="text-sm font-semibold mt-1">prddesignrolemarketing</p></div>
+                    <div><p class="text-xs text-slate-500 uppercase font-bold tracking-wider">Versi</p><p class="text-sm font-semibold mt-1">1.0.0</p></div>
+                    <div><p class="text-xs text-slate-500 uppercase font-bold tracking-wider">Tanggal</p><p class="text-sm font-semibold mt-1">Agustus 2026</p></div>
+                    <div><p class="text-xs text-slate-500 uppercase font-bold tracking-wider">Status</p><p class="text-sm font-semibold text-emerald-600 mt-1">Disetujui (Approved)</p></div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-3">2. Latar Belakang & Ringkasan Eksekutif</h2>
+                <p class="text-slate-600">Pembaruan (revamp) desain antarmuka ini difokuskan secara khusus pada pengguna dengan <strong>Role Marketing</strong>. Tujuan utama dari pembaruan ini adalah untuk memodernisasi tampilan aplikasi (terutama pada modul <em>Broadcast</em> dan <em>Kalkulator Pinjaman</em>) agar lebih ergonomis, mendukung produktivitas kerja yang tinggi, dan memberikan pengalaman visual yang selaras dengan tren aplikasi modern masa kini (seperti kelancaran fungsi di perangkat mobile, dukungan mode gelap, dan struktur data yang mudah dibaca).</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-3">3. Sistem Desain Global (UI/UX Guidelines)</h2>
+                <ul class="list-disc list-inside space-y-2 text-slate-600 ml-2">
+                    <li><strong>Palet Warna:</strong> Didominasi oleh warna-warna netral modern (<code class="bg-slate-100 px-1.5 py-0.5 rounded text-sm print-border border">slate</code>) dengan warna aksen <code class="bg-blue-100 text-blue-700 px-1.5 py-0.5 rounded text-sm border border-blue-200">blue-600</code> untuk interaksi utama dan <code class="bg-emerald-100 text-emerald-700 px-1.5 py-0.5 rounded text-sm border border-emerald-200">emerald-500</code> untuk indikator keberhasilan/hasil akhir.</li>
+                    <li><strong>Bentuk & Ruang (Spacing):</strong> Menggunakan sudut yang melengkung mulus (<code class="bg-slate-100 px-1.5 py-0.5 rounded text-sm border">rounded-3xl</code> untuk kontainer utama, dan <code class="bg-slate-100 px-1.5 py-0.5 rounded text-sm border">rounded-xl</code> untuk tombol/input). Memanfaatkan <em>padding</em> yang luas (<em>breathable spacing</em>) guna memberikan kesan lega dan profesional.</li>
+                    <li><strong>Dark Mode Support:</strong> Seluruh komponen dirancang untuk dapat beradaptasi secara otomatis dengan mode gelap (menghindari warna hitam pekat, melainkan menggunakan palet <code class="bg-slate-100 px-1.5 py-0.5 rounded text-sm border">#0f172a</code> untuk mengurangi mata lelah).</li>
+                    <li><strong>Responsivitas Penuh:</strong> Tata letak mematuhi prinsip <em>Mobile-First</em>. Pada layar kecil, elemen akan otomatis disusun menumpuk (<em>stacking</em>) secara vertikal dengan lebar 100%, dan melebar menjadi sistem kolom (<em>grid</em>) pada layar tablet/desktop.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-4">4. Spesifikasi Modul: Broadcast WhatsApp</h2>
+                <div class="border-l-4 border-blue-500 pl-4 space-y-3">
+                    <p class="text-slate-600"><strong>A. Simulator Live Preview (Smartphone):</strong></p>
+                    <ul class="list-disc list-inside space-y-1 text-slate-600 ml-2">
+                        <li>Menampilkan simulasi bentuk fisik smartphone modern yang membulat secara <em>real-time</em>.</li>
+                        <li><em>Chat bubble</em> (balon pesan) akan secara dinamis menyuntikkan (<em>inject</em>) variabel data pelanggan sesuai dengan target preview yang dipilih.</li>
+                        <li>Menghilangkan teks elemen bawaan vendor (footer) agar tampilan bersih sepenuhnya (<em>white-label</em>).</li>
+                    </ul>
+                    <p class="text-slate-600 mt-4"><strong>B. Dropdown Target & Template:</strong></p>
+                    <ul class="list-disc list-inside space-y-1 text-slate-600 ml-2">
+                        <li>Kotak pilihan (<em>dropdown</em>) didesain agar memanjang secara penuh (<em>full-width 100%</em>) mengisi wadahnya, dihiasi dengan latar <code class="bg-slate-50 px-1.5 py-0.5 rounded text-sm border">slate-50</code> dan cincin fokus berwarna biru menyala saat dipilih.</li>
+                        <li>Teks label (misal: "Pilih Template" atau "Target:") diletakkan persis di atas dropdown dengan format bersusun vertikal agar simetris, rapi, dan mudah diklik di perangkat <em>touchscreen</em> (HP).</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-4">5. Spesifikasi Modul: Kalkulator Pinjaman</h2>
+                <div class="border-l-4 border-emerald-500 pl-4 space-y-3">
+                    <p class="text-slate-600">Tampilan dirombak dari desain seadanya menjadi tata letak 2-Kolom (di layar Desktop) yang kokoh dan intuitif:</p>
+                    <ul class="list-disc list-inside space-y-2 text-slate-600 ml-2">
+                        <li><strong>Panel Input (Kiri):</strong> Terdiri dari form terstruktur untuk "Sisa Angsuran", "Angsuran Aktif", "Pelunasan Nego", "Plafon", dan "Nopol". Dilengkapi <em>checkbox</em> bergaya modern-minimalis (kotak centang kustom interaktif) untuk opsi "Denda Harian" dan biaya "Admin".</li>
+                        <li><strong>Panel Hasil (Kanan):</strong> Menampilkan ringkasan kalkulasi seketika. Fokus utama diberikan pada blok "Diterima" yang ditonjolkan dengan warna latar hijau (Emerald) berukuran ekstra besar. Di bawahnya, terdapat daftar <em>Grid</em> "Tenor Angsuran" yang interaktif, menampilkan jumlah bulan dan rincian rupiah secara berdampingan dengan efek <em>hover</em>.</li>
+                        <li><strong>Panel Struk Digital / Salin (Bawah):</strong> Merekapitulasi seluruh input dan hasil menjadi satu kesatuan mirip setruk digital berpalet biru-putih. Dilengkapi sebuah tombol <strong>"Salin"</strong> yang, apabila ditekan, akan menyalin teks sekaligus memicu efek animasi <em>confetti</em> (taburan kertas perayaan) guna memberikan kepuasan mikro (<em>delightful micro-interaction</em>) bagi staf marketing.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-bold text-slate-900 mb-3">6. Metrik Kesuksesan (Success Metrics)</h2>
+                <ul class="list-decimal list-inside space-y-2 text-slate-600 ml-2">
+                    <li><strong>Task Success Rate:</strong> Pengguna marketing dapat menyimulasikan pinjaman dan menyalin hasilnya untuk dikirim ke nasabah hanya dengan 1 klik (mempercepat proses <em>follow-up</em> hingga 40%).</li>
+                    <li><strong>Mobile Usability:</strong> 100% tata letak (termasuk kolom input dan pratinjau chat) merespons ke dalam 1 kolom vertikal rapi di layar HP tanpa adanya elemen yang tumpah (<em>overflow</em>).</li>
+                    <li><strong>Visual Comfort:</strong> Penerapan warna <em>slate</em> mengurangi kontras tajam khas antarmuka lama, melindungi staf marketing dari kelelahan mata akibat menatap layar secara konstan (lebih dari 6 jam/hari).</li>
+                </ul>
+            </section>
+        </div>
+        
+        <!-- Footer -->
+        <div class="mt-16 pt-8 border-t border-slate-200 print-border text-center">
+            <p class="text-sm text-slate-500 font-medium">Dokumen ini dikurasi secara otomatis oleh Sistem Desain Web</p>
+            <p class="text-xs text-slate-400 mt-1">&copy; 2026 Divisi Pengembangan Produk & UI/UX</p>
+        </div>
+    </div>
+</body>
+</html>
